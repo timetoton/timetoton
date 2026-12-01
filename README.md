@@ -15,7 +15,7 @@
 
 ```c
 
-#include <stdio.h>
+#include <unistd.h>
 
 struct timetoton {
     const char* name;
@@ -23,7 +23,7 @@ struct timetoton {
     const char* interests;
 };
 
-int 
+int
 main(void)
 {
     struct timetoton TTT = {
@@ -32,7 +32,9 @@ main(void)
         .interests = "linux, programming\n"
     };
 
-    printf("%s%s%s", TTT.name, TTT.location, TTT.interests);
+    write(1, TTT.name, 11);
+    write(1, TTT.location, 11);
+    write(1, TTT.interests, 21);
 
     return 0;
 }
