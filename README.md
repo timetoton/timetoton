@@ -13,7 +13,7 @@
 
 ## `~/about`
 
-```с
+```c
 
 #include <stdio.h>
 
@@ -62,3 +62,4 @@ linux, programming
 - **[devshop](https://github.com/timetoton/devshop)** — pet project
 
 ---
+
