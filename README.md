@@ -1,17 +1,64 @@
-<div align="center">
+```text
+████████╗██╗███╗   ███╗███████╗████████╗ ██████╗ ████████╗ ██████╗ ███╗   ██╗
+╚══██╔══╝██║████╗ ████║██╔════╝╚══██╔══╝██╔═══██╗╚══██╔══╝██╔══╝  ██╗████╗  ██║
+   ██║   ██║██╔████╔██║█████╗     ██║   ██║   ██║   ██║   ██║  ███╗██╔██╗ ██║
+   ██║   ██║██║╚██╔╝██║██╔══╝     ██║   ██║   ██║   ██║   ██║   ██║██║╚██╗██║
+   ██║   ██║██║ ╚═╝ ██║███████╗   ██║   ╚██████╔╝   ██║   ╚██████╔╝██║ ╚████║
+   ╚═╝   ╚═╝╚═╝     ╚═╝╚══════╝   ╚═╝    ╚═════╝    ╚═╝    ╚═════╝ ╚═╝  ╚═══╝
+```
 
-<img src="header.png" width="100%" alt="timetoton">
+*somewhere between code and daydreams.*
 
-<br> <br> <br>
+---
 
-<img src="photo.png" width="170" alt="">
+## `~/about`
 
-<br> <br>
+```с
 
-⋆。°✩ ━━━━━━━━━━━━━━━━ ✩°。⋆
+#include <stdio.h>
 
-<img src="https://skillicons.dev/icons?i=c,linux,git,bash,vim,cmake&theme=dark" alt="">
+struct timetoton {
+    const char* name;
+    const char* location;
+    const char* interests;
+};
 
-⋆。°✩ ━━━━━━━━━━━━━━━━ ✩°。⋆
+int 
+main(void)
+{
+    struct timetoton TTT = {
+        .name = "timetoton\n",
+        .location = "somewhere\n",
+        .interests = "linux, programming\n"
+    };
 
-</div>
+    printf("%s%s%s", TTT.name, TTT.location, TTT.interests);
+
+    return 0;
+}
+
+```
+
+```sh
+
+lispy@archlinux ~> clang about.c
+lispy@archlinux ~> ./a.out
+timetoton
+somewhere
+linux, programming
+
+```
+
+
+
+## `~/stack`
+
+
+<img src="https://skillicons.dev/icons?i=c,cpp,linux,git,vim,arch" />
+
+
+## `~/projects`
+
+- **[devshop](https://github.com/timetoton/devshop)** — pet project
+
+---
