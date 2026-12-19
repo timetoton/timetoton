@@ -18,7 +18,6 @@
 ## `~/projects`
 
 - **[devshop](https://github.com/timetoton/devshop)** — pet project
-- **[xw](https://github.com/timetoton/xw)** - X Window ( Manager )
 
 ---
 
