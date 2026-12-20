@@ -12,7 +12,7 @@
 ## `~/stack`
 
 
-<img src="https://skillicons.dev/icons?i=c,cpp,linux,git,cmake,vim,arch" />
+<img src="https://skillicons.dev/icons?i=c,cpp,linux,git,cmake,vim" />
 
 
 ## `~/projects`
